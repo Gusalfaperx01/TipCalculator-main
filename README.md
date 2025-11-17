@@ -1,0 +1,1 @@
+TipCalculator es una aplicación móvil creada utilizando React Native.
